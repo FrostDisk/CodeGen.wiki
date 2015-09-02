@@ -1,0 +1,1 @@
+In this article we will explain the structure of a CodeGen Plugin. Actually CodeGen supports two types of plugin: one to access database models and other to configure the source codes or database scripts generations.
